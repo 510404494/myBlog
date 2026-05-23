@@ -1,0 +1,17 @@
+.tag-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  font-size: 13px;
+  border-radius: 100px;
+  border: 1px solid rgba(179, 71, 234, 0.3);
+  background-color: var(--color-tag-bg);
+  color: var(--color-tag-text);
+  font-weight: 500;
+  white-space: nowrap;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.tag-badge:hover {
+  border-color: rgba(179, 71, 234, 0.6);
+  box-shadow: var(--color-glow-purple);
+}

@@ -1,0 +1,29 @@
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: rgba(10, 10, 15, 0.9);
+  border-bottom: 1px solid var(--color-border);
+  backdrop-filter: blur(16px);
+  box-shadow: 0 1px 12px rgba(0, 255, 136, 0.06);
+}
+
+.header-inner {
+  max-width: var(--max-width-site);
+  margin: 0 auto;
+  padding: 16px 24px;
+}
+
+.header-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-text);
+  text-decoration: none;
+  letter-spacing: 0.02em;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.header-logo:hover {
+  color: var(--color-accent);
+  text-shadow: var(--color-glow-green);
+}

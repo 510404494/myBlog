@@ -1,0 +1,157 @@
+.home-page-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 32px;
+  letter-spacing: 0.02em;
+  position: relative;
+  display: inline-block;
+}
+
+.home-page-title::after {
+  content: '';
+  position: absolute;
+  bottom: -4px;
+  left: 0;
+  width: 60%;
+  height: 2px;
+  background: linear-gradient(90deg, var(--color-accent), var(--color-accent-alt));
+  border-radius: 2px;
+  box-shadow: var(--color-glow-green);
+}
+
+.home-page-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.home-page-notice {
+  background-color: rgba(179, 71, 234, 0.1);
+  border: 1px solid rgba(179, 71, 234, 0.25);
+  border-radius: var(--radius);
+  padding: 10px 16px;
+  margin-bottom: 24px;
+  font-size: 0.9rem;
+  color: var(--color-accent-alt);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.retry-btn {
+  font-family: inherit;
+  font-size: 0.85rem;
+  padding: 4px 12px;
+  border: 1px solid var(--color-accent);
+  border-radius: var(--radius);
+  background: transparent;
+  color: var(--color-accent);
+  cursor: pointer;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.retry-btn:hover {
+  background-color: rgba(0, 255, 136, 0.1);
+  box-shadow: var(--color-glow-green);
+}
+
+.home-page-empty {
+  color: var(--color-text-secondary);
+  text-align: center;
+  padding: 64px 0;
+}
+
+/* Skeleton loading */
+.skeleton-card {
+  pointer-events: none;
+}
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    rgba(0, 255, 136, 0.04) 25%,
+    rgba(0, 255, 136, 0.08) 50%,
+    rgba(0, 255, 136, 0.04) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s ease-in-out infinite;
+  border-radius: var(--radius);
+}
+
+.skeleton-title {
+  height: 24px;
+  width: 70%;
+  margin-bottom: 12px;
+}
+
+.skeleton-date {
+  height: 16px;
+  width: 40%;
+  margin-bottom: 16px;
+}
+
+.skeleton-text {
+  height: 16px;
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.skeleton-text.short {
+  width: 60%;
+}
+
+.skeleton-tags {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+
+.skeleton-tag {
+  height: 24px;
+  width: 56px;
+  border-radius: 100px;
+}
+
+.skeleton-back {
+  height: 18px;
+  width: 80px;
+  margin-bottom: 24px;
+}
+
+.skeleton-post-title {
+  height: 36px;
+  width: 80%;
+  margin-bottom: 12px;
+}
+
+.skeleton-post-meta {
+  height: 18px;
+  width: 50%;
+  margin-bottom: 40px;
+}
+
+.skeleton-post-line {
+  height: 18px;
+  width: 100%;
+  margin-bottom: 14px;
+}
+
+.skeleton-post-line.short {
+  width: 40%;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@media (min-width: 768px) {
+  .home-page-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
